@@ -33,7 +33,7 @@ Simulación en LTspice de la compuerta inversora (NOT) en dos familias lógicas:
 | CMOS 1 kHz | CD4069UB | `PULSE(0 5 0 1n 1n 0.5m 1m)` | `.tran 0.01` |
 | CMOS 10 kHz | CD4069UB | `PULSE(0 5 0 1n 1n 0.05m 0.1m)` | `.tran 0.001` |
 | CMOS 100 kHz | CD4069UB | `PULSE(0 5 0 1n 1n 0.005m 0.01m)` | `.tran 0.0001` |
-| CMOS 1 MHz | CD4069UB | — | — |
+| CMOS 1 MHz | CD4069UB | `PULSE(0 5 0 1n 1n 0.0005m 0.001m)` | `.tran 0.00001` |
 
 ---
 
