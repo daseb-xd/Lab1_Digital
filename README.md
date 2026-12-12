@@ -3,6 +3,11 @@
 Laboratorio #1 de la asignatura **Electrónica Digital I** (2026-2).
 Simulación en LTspice y comprobación en protobard de compuertas lógicas.
 
+
+Integrantes:
+-Daniel Jiménez
+-Taizoo Ávila
+-Sebastian Poveda
 ## Video
 
 [![Ver video del laboratorio](https://img.youtube.com/vi/wJ73tGrLLRk/hqdefault.jpg)](https://www.youtube.com/watch?v=wJ73tGrLLRk)
