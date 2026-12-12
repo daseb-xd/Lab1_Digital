@@ -1,7 +1,7 @@
 # Laboratorio 1 — Electrónica Digital I
 
 Laboratorio #1 de la asignatura **Electrónica Digital I** (2026-2).
-Simulación en LTspice de la compuerta inversora (NOT) en dos familias lógicas: **TTL** (SN74LS04) y **CMOS** (CD4069UB).
+Simulación en LTspice y comprobación en protobard de compuertas lógicas.
 
 ## Video
 
